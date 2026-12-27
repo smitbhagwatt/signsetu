@@ -1,0 +1,47 @@
+# Local Python tools and build output
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Local environments and editor state
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Private inputs and derived artifacts
+/data/
+/recordings/
+/captures/
+/landmarks/
+/models/
+/artifacts/
+/private/
+dataset*.csv
+*.mkv
+*.wav
+*.mp4
+*.mov
+*.avi
+*.webm
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.task
+*.onnx
+*.tflite
+*.pt
+*.pth
